@@ -1,6 +1,6 @@
 <?php $this->assign('title', strtoupper($release->acronym) . ' - ' . $type->name . ' List'); ?>
 
-<?php echo $this->element('call'); ?>
+<?php // echo $this->element('call'); ?>
 
 <div class="submissions index content">
     <div class="submissions-header">
